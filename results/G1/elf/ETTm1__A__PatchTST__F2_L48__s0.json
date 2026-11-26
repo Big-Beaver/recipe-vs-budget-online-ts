@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__PatchTST__F2_L48__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "PatchTST",
+ "recipe": "F2_L48",
+ "seed": 0,
+ "mse_frozen": 1.4431432485580444,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.567704439163208,
+ "seconds": 42.1
+}

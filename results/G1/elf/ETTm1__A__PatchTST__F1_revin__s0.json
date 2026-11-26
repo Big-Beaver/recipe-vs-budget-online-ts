@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__PatchTST__F1_revin__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "PatchTST",
+ "recipe": "F1_revin",
+ "seed": 0,
+ "mse_frozen": 1.4909969568252563,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.562200665473938,
+ "seconds": 44.5
+}

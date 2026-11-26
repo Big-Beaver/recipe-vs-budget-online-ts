@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__TimeBase__F4_trend_seasonal__s0",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "TimeBase",
+ "recipe": "F4_trend_seasonal",
+ "seed": 0,
+ "mse_frozen": 1.2305396795272827,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.0328282117843628,
+ "seconds": 3.3
+}

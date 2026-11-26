@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__DLinear__F1_revin__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "DLinear",
+ "recipe": "F1_revin",
+ "seed": 0,
+ "mse_frozen": 0.7197763919830322,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.5422996878623962,
+ "seconds": 11.1
+}

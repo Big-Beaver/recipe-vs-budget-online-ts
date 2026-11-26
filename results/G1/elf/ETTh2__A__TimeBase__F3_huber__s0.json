@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__TimeBase__F3_huber__s0",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "TimeBase",
+ "recipe": "F3_huber",
+ "seed": 0,
+ "mse_frozen": 1.1627100706100464,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.0262337923049927,
+ "seconds": 2.8
+}

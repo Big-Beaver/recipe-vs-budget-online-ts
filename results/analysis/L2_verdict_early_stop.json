@@ -1,0 +1,291 @@
+{
+ "arm": "early_stop",
+ "n_runs": 432,
+ "gate": "PASS",
+ "threshold": 2.0,
+ "n_boot": 2000,
+ "criterion": "稳健显著 = bootstrap 95% CI 下界 > 阈值；门判定只依赖该 CI 判据，不依赖点估计或动态范围阈值",
+ "n_cells": 8,
+ "n_informative": 4,
+ "n_low_resolution": 2,
+ "per_dataset": {
+  "ETTh2": {
+   "预算伪影": 2,
+   "交互主导": 1,
+   "配方主导": 1
+  },
+  "ETTm1": {
+   "分辨率不足": 2,
+   "两者均弱": 2
+  }
+ },
+ "cells": [
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "kind": "预算伪影",
+   "verdict": "配方效应主要是数据预算伪影（预算充足后配方趋同）→ 校正审计建议(e)解读",
+   "median_std_mse": 0.7758681823692988,
+   "range_ratio": 5.083138859872321,
+   "range_span": 2.7642776283876396,
+   "resolution_low": false,
+   "budget_ratio": 3.0147281692900143,
+   "budget_ci": [
+    2.937669072640331,
+    3.084138835400831
+   ],
+   "budget_robust_sig": true,
+   "budget_borderline": false,
+   "recipe_ratio_p25": 1.070570436957766,
+   "recipe_ci": [
+    1.0596015219212664,
+    1.1142981346570076
+   ],
+   "recipe_robust_sig": false,
+   "recipe_borderline": false,
+   "recipe_ratio_all_budgets": 2.302609775319933,
+   "ss_budget_pct": 51.45551544886269,
+   "ss_recipe_pct": 19.120696104777625,
+   "ss_interaction_pct": 29.423788446359676
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "kind": "交互主导",
+   "verdict": "交互主导（预算与配方都稳健显著）→ 需分数据集/backbone 报告",
+   "median_std_mse": 3.025161498243464,
+   "range_ratio": 15.73381355464553,
+   "range_span": 10.552741467197748,
+   "resolution_low": false,
+   "budget_ratio": 3.261052543032745,
+   "budget_ci": [
+    3.080549640273282,
+    3.4503910131200275
+   ],
+   "budget_robust_sig": true,
+   "budget_borderline": false,
+   "recipe_ratio_p25": 3.267469528840906,
+   "recipe_ci": [
+    3.0992323143182707,
+    4.254948586603958
+   ],
+   "recipe_robust_sig": true,
+   "recipe_borderline": false,
+   "recipe_ratio_all_budgets": 6.15857159764227,
+   "ss_budget_pct": 38.881062849147604,
+   "ss_recipe_pct": 38.25962488661982,
+   "ss_interaction_pct": 22.859312264232575
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "kind": "配方主导",
+   "verdict": "配方效应真实且主导（预算充足时配方仍稳健差≥2×）→ 跨论文相对提升%不可比",
+   "median_std_mse": 12.568965870497205,
+   "range_ratio": 18.19271848044293,
+   "range_span": 17.786850644109265,
+   "resolution_low": false,
+   "budget_ratio": 1.3816517176082705,
+   "budget_ci": [
+    1.2243711397892045,
+    1.4878313793630022
+   ],
+   "budget_robust_sig": false,
+   "budget_borderline": false,
+   "recipe_ratio_p25": 11.652535809860893,
+   "recipe_ci": [
+    11.249447192527482,
+    15.361245324541107
+   ],
+   "recipe_robust_sig": true,
+   "recipe_borderline": false,
+   "recipe_ratio_all_budgets": 13.370178917385946,
+   "ss_budget_pct": 8.940016287132387,
+   "ss_recipe_pct": 84.70755113213364,
+   "ss_interaction_pct": 6.3524325807339785
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "kind": "预算伪影",
+   "verdict": "配方效应主要是数据预算伪影（预算充足后配方趋同）→ 校正审计建议(e)解读",
+   "median_std_mse": 0.8681806819826221,
+   "range_ratio": 6.011605762239029,
+   "range_span": 3.420473542540166,
+   "resolution_low": false,
+   "budget_ratio": 3.1972780503990577,
+   "budget_ci": [
+    2.9954266531086655,
+    3.383543201901693
+   ],
+   "budget_robust_sig": true,
+   "budget_borderline": false,
+   "recipe_ratio_p25": 1.1197993955532533,
+   "recipe_ci": [
+    1.1064023563161376,
+    1.1900298532572358
+   ],
+   "recipe_robust_sig": false,
+   "recipe_borderline": false,
+   "recipe_ratio_all_budgets": 2.4956986684347062,
+   "ss_budget_pct": 53.81824010949857,
+   "ss_recipe_pct": 19.85173653459948,
+   "ss_interaction_pct": 26.330023355901954
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "kind": "分辨率不足",
+   "verdict": "分辨率不足：cell 内全部 run 的动态范围仅 1.21×（< 阈值 2.0×），原理上无法分辨配方/预算效应；中位 std_mse=0.74 → 不计入投票，单独如实报告",
+   "median_std_mse": 0.7402240283829093,
+   "range_ratio": 1.2137178823044716,
+   "range_span": 0.14844684825812948,
+   "resolution_low": true,
+   "budget_ratio": 1.1206389953396803,
+   "budget_ci": [
+    1.1100114916397597,
+    1.1309327783330843
+   ],
+   "budget_robust_sig": false,
+   "budget_borderline": false,
+   "recipe_ratio_p25": 1.0376867123873026,
+   "recipe_ci": [
+    1.02484046280648,
+    1.052755286641861
+   ],
+   "recipe_robust_sig": false,
+   "recipe_borderline": false,
+   "recipe_ratio_all_budgets": 1.033216374304466,
+   "ss_budget_pct": 86.44743421141426,
+   "ss_recipe_pct": 3.9232333499892404,
+   "ss_interaction_pct": 9.629332438596494
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "kind": "分辨率不足",
+   "verdict": "分辨率不足：cell 内全部 run 的动态范围仅 1.74×（< 阈值 2.0×），原理上无法分辨配方/预算效应；中位 std_mse=1.32 → 不计入投票，单独如实报告",
+   "median_std_mse": 1.3172819196021595,
+   "range_ratio": 1.7355673659139816,
+   "range_span": 0.6542547949695426,
+   "resolution_low": true,
+   "budget_ratio": 1.1825485454171736,
+   "budget_ci": [
+    1.1248465359991546,
+    1.2418605268215446
+   ],
+   "budget_robust_sig": false,
+   "budget_borderline": false,
+   "recipe_ratio_p25": 1.239438537217924,
+   "recipe_ci": [
+    1.1675772216267917,
+    1.3709088638155518
+   ],
+   "recipe_robust_sig": false,
+   "recipe_borderline": false,
+   "recipe_ratio_all_budgets": 1.0332842935610473,
+   "ss_budget_pct": 55.46950320084977,
+   "ss_recipe_pct": 0.8003141959652209,
+   "ss_interaction_pct": 43.730182603185
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "kind": "两者均弱",
+   "verdict": "两者均不稳健显著（临界不计显著：配方 1.90× CI[1.80,2.01]） → 动态范围 2.23×，效应弱或不可分辨，如实报告",
+   "median_std_mse": 1.859631818353197,
+   "range_ratio": 2.2343356147406754,
+   "range_span": 1.2684247226829506,
+   "resolution_low": false,
+   "budget_ratio": 1.0306542271677412,
+   "budget_ci": [
+    1.0138986667167598,
+    1.0488495366654105
+   ],
+   "budget_robust_sig": false,
+   "budget_borderline": false,
+   "recipe_ratio_p25": 1.9030658112395282,
+   "recipe_ci": [
+    1.801437205142137,
+    2.0053118635414835
+   ],
+   "recipe_robust_sig": false,
+   "recipe_borderline": true,
+   "recipe_ratio_all_budgets": 1.9446002232435022,
+   "ss_budget_pct": 4.313658263905283,
+   "ss_recipe_pct": 92.65628856725353,
+   "ss_interaction_pct": 3.0300531688411905
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "kind": "两者均弱",
+   "verdict": "两者均不稳健显著 → 动态范围 2.01×，效应弱或不可分辨，如实报告",
+   "median_std_mse": 0.7737203333700876,
+   "range_ratio": 2.010400101956352,
+   "range_span": 0.7090406805404921,
+   "resolution_low": false,
+   "budget_ratio": 1.2324897781996902,
+   "budget_ci": [
+    1.1471117762016825,
+    1.3251641331396182
+   ],
+   "budget_robust_sig": false,
+   "budget_borderline": false,
+   "recipe_ratio_p25": 1.1950774986591413,
+   "recipe_ci": [
+    1.0353492110297688,
+    1.4293258282453323
+   ],
+   "recipe_robust_sig": false,
+   "recipe_borderline": false,
+   "recipe_ratio_all_budgets": 1.2808255382465934,
+   "ss_budget_pct": 47.88437068918147,
+   "ss_recipe_pct": 43.205443119259435,
+   "ss_interaction_pct": 8.910186191559092
+  }
+ ],
+ "verdicts": [
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "verdict": "配方效应主要是数据预算伪影（预算充足后配方趋同）→ 校正审计建议(e)解读"
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "verdict": "交互主导（预算与配方都稳健显著）→ 需分数据集/backbone 报告"
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "verdict": "配方效应真实且主导（预算充足时配方仍稳健差≥2×）→ 跨论文相对提升%不可比"
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "verdict": "配方效应主要是数据预算伪影（预算充足后配方趋同）→ 校正审计建议(e)解读"
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "verdict": "分辨率不足：cell 内全部 run 的动态范围仅 1.21×（< 阈值 2.0×），原理上无法分辨配方/预算效应；中位 std_mse=0.74 → 不计入投票，单独如实报告"
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "verdict": "分辨率不足：cell 内全部 run 的动态范围仅 1.74×（< 阈值 2.0×），原理上无法分辨配方/预算效应；中位 std_mse=1.32 → 不计入投票，单独如实报告"
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "verdict": "两者均不稳健显著（临界不计显著：配方 1.90× CI[1.80,2.01]） → 动态范围 2.23×，效应弱或不可分辨，如实报告"
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "verdict": "两者均不稳健显著 → 动态范围 2.01×，效应弱或不可分辨，如实报告"
+  }
+ ],
+ "dominant": "预算伪影"
+}

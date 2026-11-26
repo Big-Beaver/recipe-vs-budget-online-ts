@@ -1,0 +1,303 @@
+{
+ "n_runs": 36,
+ "rows": [
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "CMoS",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.9882756441309001,
+   "sd": 0.01929707087946671,
+   "min": 0.9687189277733108,
+   "max": 1.0073021415013788
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "CMoS",
+   "recipe": "F5_earlystop",
+   "n_seed": 3,
+   "mean": 0.9824346112127831,
+   "sd": 0.007240062072113607,
+   "min": 0.9768285705355565,
+   "max": 0.9906086398135403
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "CMoS",
+   "recipe": "F5_epoch5",
+   "n_seed": 3,
+   "mean": 1.1380765555654742,
+   "sd": 0.01587006633147388,
+   "min": 1.126764119079198,
+   "max": 1.1562179887015709
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "CMoS",
+   "recipe": "F6_tslib",
+   "n_seed": 3,
+   "mean": 11.824701144854666,
+   "sd": 0.26779295006584075,
+   "min": 11.580684601979415,
+   "max": 12.111193486060078
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.8926475684449718,
+   "sd": 0.13677223098830338,
+   "min": 0.8001522762576712,
+   "max": 1.049755977939869
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "DLinear",
+   "recipe": "F5_earlystop",
+   "n_seed": 3,
+   "mean": 0.7591339976162778,
+   "sd": 0.029059737683844237,
+   "min": 0.7256656281102357,
+   "max": 0.7779585259317581
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "DLinear",
+   "recipe": "F5_epoch5",
+   "n_seed": 3,
+   "mean": 0.8341449189703954,
+   "sd": 0.05674152775484047,
+   "min": 0.7918498777218116,
+   "max": 0.8986277379816695
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "DLinear",
+   "recipe": "F6_tslib",
+   "n_seed": 3,
+   "mean": 1.744551596156808,
+   "sd": 0.08205458330752106,
+   "min": 1.6543954061293444,
+   "max": 1.8148655920177417
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "TimeBase",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.8308439127381195,
+   "sd": 0.013036477619236939,
+   "min": 0.8209961737295977,
+   "max": 0.8456276136827192
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "TimeBase",
+   "recipe": "F5_earlystop",
+   "n_seed": 3,
+   "mean": 0.8245496881505122,
+   "sd": 0.04731147591683528,
+   "min": 0.7742626609568962,
+   "max": 0.8681806819826221
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "TimeBase",
+   "recipe": "F5_epoch5",
+   "n_seed": 3,
+   "mean": 0.8949029208057132,
+   "sd": 0.089081266920232,
+   "min": 0.8295360017406674,
+   "max": 0.996367529900245
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "A",
+   "backbone": "TimeBase",
+   "recipe": "F6_tslib",
+   "n_seed": 3,
+   "mean": 9.51474295092243,
+   "sd": 0.07104038259806626,
+   "min": 9.45617754935982,
+   "max": 9.59376805076668
+  }
+ ],
+ "recommendations": [
+  {
+   "dataset": "ETTh2",
+   "backbone": "CMoS",
+   "rank": 1,
+   "recipe": "F5_earlystop",
+   "mean_std_mse": 0.9824346112127831,
+   "sd": 0.007240062072113607,
+   "n_seed": 3,
+   "gain_vs_B0": 0.005841032918116995,
+   "gain_ratio": 0.9940896722965852,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "CMoS",
+   "rank": 2,
+   "recipe": "B0",
+   "mean_std_mse": 0.9882756441309001,
+   "sd": 0.01929707087946671,
+   "n_seed": 3,
+   "gain_vs_B0": 0.0,
+   "gain_ratio": 1.0,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "CMoS",
+   "rank": 3,
+   "recipe": "F5_epoch5",
+   "mean_std_mse": 1.1380765555654742,
+   "sd": 0.01587006633147388,
+   "n_seed": 3,
+   "gain_vs_B0": -0.14980091143457408,
+   "gain_ratio": 1.1515780666296906,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "rank": 1,
+   "recipe": "F5_earlystop",
+   "mean_std_mse": 0.7591339976162778,
+   "sd": 0.029059737683844237,
+   "n_seed": 3,
+   "gain_vs_B0": 0.13351357082869408,
+   "gain_ratio": 0.8504296930296017,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "rank": 2,
+   "recipe": "F5_epoch5",
+   "mean_std_mse": 0.8341449189703954,
+   "sd": 0.05674152775484047,
+   "n_seed": 3,
+   "gain_vs_B0": 0.058502649474576396,
+   "gain_ratio": 0.9344616492077714,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "rank": 3,
+   "recipe": "B0",
+   "mean_std_mse": 0.8926475684449718,
+   "sd": 0.13677223098830338,
+   "n_seed": 3,
+   "gain_vs_B0": 0.0,
+   "gain_ratio": 1.0,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "rank": 1,
+   "recipe": "F5_earlystop",
+   "mean_std_mse": 0.8245496881505122,
+   "sd": 0.04731147591683528,
+   "n_seed": 3,
+   "gain_vs_B0": 0.006294224587607311,
+   "gain_ratio": 0.9924242995692607,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "rank": 2,
+   "recipe": "B0",
+   "mean_std_mse": 0.8308439127381195,
+   "sd": 0.013036477619236939,
+   "n_seed": 3,
+   "gain_vs_B0": 0.0,
+   "gain_ratio": 1.0,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "rank": 3,
+   "recipe": "F5_epoch5",
+   "mean_std_mse": 0.8949029208057132,
+   "sd": 0.089081266920232,
+   "n_seed": 3,
+   "gain_vs_B0": -0.06405900806759368,
+   "gain_ratio": 1.0771011342629708,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  }
+ ],
+ "consistency": {
+  "split": "A",
+  "datasets": [
+   "ETTh2"
+  ],
+  "backbones": [
+   "CMoS",
+   "DLinear",
+   "TimeBase"
+  ],
+  "pairs": [
+   {
+    "dataset": "ETTh2",
+    "backbone_a": "CMoS",
+    "backbone_b": "DLinear",
+    "n_recipes": 4,
+    "spearman": 0.8,
+    "kendall": 0.6666666666666666
+   },
+   {
+    "dataset": "ETTh2",
+    "backbone_a": "CMoS",
+    "backbone_b": "TimeBase",
+    "n_recipes": 4,
+    "spearman": 1.0,
+    "kendall": 1.0
+   },
+   {
+    "dataset": "ETTh2",
+    "backbone_a": "DLinear",
+    "backbone_b": "TimeBase",
+    "n_recipes": 4,
+    "spearman": 0.8,
+    "kendall": 0.6666666666666666
+   }
+  ]
+ },
+ "regimes": {
+  "ETTh2": {
+   "n_channels": 7,
+   "season": 24,
+   "n_origins": 12170,
+   "std_mse_snaive_median": 1.0,
+   "std_mse_persistence_median": 0.7546095265383079,
+   "n_runs": 36
+  }
+ }
+}

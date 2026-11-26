@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__TSMixer__F1_nonstat__s0",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "TSMixer",
+ "recipe": "F1_nonstat",
+ "seed": 0,
+ "mse_frozen": 19.655044555664062,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.5485578775405884,
+ "seconds": 6.2
+}

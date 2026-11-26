@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__DLinear__F3_huber__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "DLinear",
+ "recipe": "F3_huber",
+ "seed": 0,
+ "mse_frozen": 0.7057464718818665,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.5399526953697205,
+ "seconds": 8.7
+}

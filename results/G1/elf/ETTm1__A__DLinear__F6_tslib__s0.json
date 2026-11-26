@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__DLinear__F6_tslib__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "DLinear",
+ "recipe": "F6_tslib",
+ "seed": 0,
+ "mse_frozen": 1.0273919105529785,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.5672043561935425,
+ "seconds": 9.1
+}

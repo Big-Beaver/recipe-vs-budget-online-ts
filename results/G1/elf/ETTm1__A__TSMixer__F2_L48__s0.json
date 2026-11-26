@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__TSMixer__F2_L48__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "TSMixer",
+ "recipe": "F2_L48",
+ "seed": 0,
+ "mse_frozen": 2.093165159225464,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.5804727077484131,
+ "seconds": 22.2
+}

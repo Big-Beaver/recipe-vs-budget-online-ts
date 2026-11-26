@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__DLinear__F4_moving_avg__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "DLinear",
+ "recipe": "F4_moving_avg",
+ "seed": 0,
+ "mse_frozen": 0.7196397185325623,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.5415259599685669,
+ "seconds": 9.8
+}

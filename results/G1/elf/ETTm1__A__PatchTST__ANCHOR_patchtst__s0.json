@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__PatchTST__ANCHOR_patchtst__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "PatchTST",
+ "recipe": "ANCHOR_patchtst",
+ "seed": 0,
+ "mse_frozen": 0.9677746295928955,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.5590289235115051,
+ "seconds": 283.3
+}

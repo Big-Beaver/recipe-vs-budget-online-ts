@@ -1,0 +1,247 @@
+{
+ "n_runs": 24,
+ "rows": [
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 2,
+   "mean": 2.2481102667651873,
+   "sd": 0.089402163735285,
+   "min": 2.1848933905352173,
+   "max": 2.3113271429951574
+  },
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "DLinear",
+   "recipe": "F1_none",
+   "n_seed": 2,
+   "mean": 1.009162163350723,
+   "sd": 0.008635255965308931,
+   "min": 1.0030561153003714,
+   "max": 1.0152682114010745
+  },
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "DLinear",
+   "recipe": "F1_nonstat",
+   "n_seed": 2,
+   "mean": 2.2682966209782327,
+   "sd": 0.1769807485357877,
+   "min": 2.143152333549106,
+   "max": 2.393440908407359
+  },
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "DLinear",
+   "recipe": "F1_revin",
+   "n_seed": 2,
+   "mean": 0.7211626043618751,
+   "sd": 0.0004982513185307586,
+   "min": 0.7208102874758069,
+   "max": 0.7215149212479434
+  },
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "DLinear",
+   "recipe": "F5_earlystop",
+   "n_seed": 2,
+   "mean": 1.8845035818144806,
+   "sd": 0.09853321976477897,
+   "min": 1.8148300739466612,
+   "max": 1.9541770896823003
+  },
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "DLinear",
+   "recipe": "F5_epoch5",
+   "n_seed": 2,
+   "mean": 2.439865120982812,
+   "sd": 0.34886126287243446,
+   "min": 2.193182956312411,
+   "max": 2.686547285653213
+  },
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "PatchTST",
+   "recipe": "B0",
+   "n_seed": 2,
+   "mean": 16.82655875478656,
+   "sd": 2.2915081613309236,
+   "min": 15.206217794765147,
+   "max": 18.446899714807973
+  },
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "PatchTST",
+   "recipe": "F1_none",
+   "n_seed": 2,
+   "mean": 1.0776569725351757,
+   "sd": 0.08794850476493263,
+   "min": 1.0154679884206745,
+   "max": 1.139845956649677
+  },
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "PatchTST",
+   "recipe": "F1_nonstat",
+   "n_seed": 2,
+   "mean": 13.832750964107404,
+   "sd": 1.6702353541436008,
+   "min": 12.651716219014949,
+   "max": 15.013785709199858
+  },
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "PatchTST",
+   "recipe": "F1_revin",
+   "n_seed": 2,
+   "mean": 0.7304075988769585,
+   "sd": 0.016032463522363625,
+   "min": 0.7190709352011693,
+   "max": 0.7417442625527478
+  },
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "PatchTST",
+   "recipe": "F5_earlystop",
+   "n_seed": 2,
+   "mean": 7.748545603395478,
+   "sd": 1.5503237057921508,
+   "min": 6.65230119799559,
+   "max": 8.844790008795366
+  },
+  {
+   "dataset": "electricity",
+   "split": "A",
+   "backbone": "PatchTST",
+   "recipe": "F5_epoch5",
+   "n_seed": 2,
+   "mean": 14.091061727986546,
+   "sd": 1.4470797652803902,
+   "min": 13.067821813038945,
+   "max": 15.114301642934148
+  }
+ ],
+ "recommendations": [
+  {
+   "dataset": "electricity",
+   "backbone": "DLinear",
+   "rank": 1,
+   "recipe": "F1_revin",
+   "mean_std_mse": 0.7211626043618751,
+   "sd": 0.0004982513185307586,
+   "n_seed": 2,
+   "gain_vs_B0": 1.5269476624033123,
+   "gain_ratio": 0.32078613537028955,
+   "drift_band": "中漂移",
+   "n_channels": 321
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "DLinear",
+   "rank": 2,
+   "recipe": "F1_none",
+   "mean_std_mse": 1.009162163350723,
+   "sd": 0.008635255965308931,
+   "n_seed": 2,
+   "gain_vs_B0": 1.2389481034144643,
+   "gain_ratio": 0.4488935343918026,
+   "drift_band": "中漂移",
+   "n_channels": 321
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "DLinear",
+   "rank": 3,
+   "recipe": "F5_earlystop",
+   "mean_std_mse": 1.8845035818144806,
+   "sd": 0.09853321976477897,
+   "n_seed": 2,
+   "gain_vs_B0": 0.3636066849507067,
+   "gain_ratio": 0.8382611874844105,
+   "drift_band": "中漂移",
+   "n_channels": 321
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "PatchTST",
+   "rank": 1,
+   "recipe": "F1_revin",
+   "mean_std_mse": 0.7304075988769585,
+   "sd": 0.016032463522363625,
+   "n_seed": 2,
+   "gain_vs_B0": 16.096151155909602,
+   "gain_ratio": 0.04340801999512725,
+   "drift_band": "中漂移",
+   "n_channels": 321
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "PatchTST",
+   "rank": 2,
+   "recipe": "F1_none",
+   "mean_std_mse": 1.0776569725351757,
+   "sd": 0.08794850476493263,
+   "n_seed": 2,
+   "gain_vs_B0": 15.748901782251385,
+   "gain_ratio": 0.06404500101535142,
+   "drift_band": "中漂移",
+   "n_channels": 321
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "PatchTST",
+   "rank": 3,
+   "recipe": "F5_earlystop",
+   "mean_std_mse": 7.748545603395478,
+   "sd": 1.5503237057921508,
+   "n_seed": 2,
+   "gain_vs_B0": 9.078013151391083,
+   "gain_ratio": 0.4604949661018056,
+   "drift_band": "中漂移",
+   "n_channels": 321
+  }
+ ],
+ "consistency": {
+  "split": "A",
+  "datasets": [
+   "electricity"
+  ],
+  "backbones": [
+   "DLinear",
+   "PatchTST"
+  ],
+  "pairs": [
+   {
+    "dataset": "electricity",
+    "backbone_a": "DLinear",
+    "backbone_b": "PatchTST",
+    "n_recipes": 6,
+    "spearman": 0.8285714285714286,
+    "kendall": 0.7333333333333333
+   }
+  ]
+ },
+ "regimes": {
+  "electricity": {
+   "n_channels": 321,
+   "season": 24,
+   "n_origins": 18389,
+   "std_mse_snaive_median": 1.0,
+   "std_mse_persistence_median": 11.127064820693603,
+   "n_runs": 24
+  }
+ }
+}

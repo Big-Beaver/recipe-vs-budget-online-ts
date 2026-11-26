@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__PatchTST__F4_trend_seasonal__s1",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "PatchTST",
+ "recipe": "F4_trend_seasonal",
+ "seed": 1,
+ "mse_frozen": 1.2793232202529907,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.0382176637649536,
+ "seconds": 11.2
+}

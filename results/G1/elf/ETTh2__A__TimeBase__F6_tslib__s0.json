@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__TimeBase__F6_tslib__s0",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "TimeBase",
+ "recipe": "F6_tslib",
+ "seed": 0,
+ "mse_frozen": 14.086241722106934,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.3122557401657104,
+ "seconds": 2.8
+}

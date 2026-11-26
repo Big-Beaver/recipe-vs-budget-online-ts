@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__TSMixer__F6_tslib__s0",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "TSMixer",
+ "recipe": "F6_tslib",
+ "seed": 0,
+ "mse_frozen": 18.394426345825195,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.2977943420410156,
+ "seconds": 5.4
+}

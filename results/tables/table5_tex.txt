@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Predictive power of validation-only indicators for online robustness (G1 pool, $n{=}396$, log target). Baseline-0 is validation MSE ($\rho{=}0.507$, standalone $R^2{=}0.016$). $\Delta R^2$ is the joint-regression increment over Baseline-0; ``resid.\ var.'' is the share of Baseline-0's unexplained variance captured. Indicators marked $\dagger$ add significant incremental information (residual share $>$10\%, $p<$0.05).}
+\label{tab:predictive}
+\begin{tabular}{@{}lrrrrrl@{}}
+\toprule
+Indicator & $\rho$ & $\tau$ & $\Delta\rho$ & $\Delta R^2$ & resid.\ var. & Verdict \\
+\midrule
+res\_kurtosis$\dagger$ & -0.692 & -0.498 & -1.199 & 0.524 & 0.533 & significant increment \\
+res\_q99\_q50$\dagger$ & -0.635 & -0.435 & -1.142 & 0.451 & 0.459 & significant increment \\
+res\_q95\_q50$\dagger$ & -0.581 & -0.394 & -1.088 & 0.384 & 0.391 & significant increment \\
+res\_acf\_decay$\dagger$ & +0.314 & +0.193 & -0.193 & 0.185 & 0.188 & significant increment \\
+drift\_mean$\dagger$ & -0.354 & -0.280 & -0.861 & 0.183 & 0.186 & significant increment \\
+drift\_ks$\dagger$ & -0.348 & -0.284 & -0.855 & 0.183 & 0.186 & significant increment \\
+drift\_stdratio$\dagger$ & +0.347 & +0.276 & -0.161 & 0.183 & 0.186 & significant increment \\
+drift\_mmd$\dagger$ & -0.337 & -0.269 & -0.845 & 0.134 & 0.136 & significant increment \\
+res\_acf1$\dagger$ & -0.315 & -0.179 & -0.822 & 0.129 & 0.131 & significant increment \\
+tcv\_ratio & +0.214 & +0.179 & -0.293 & 0.090 & 0.091 & insufficient increment \\
+\bottomrule
+\end{tabular}
+\end{table}

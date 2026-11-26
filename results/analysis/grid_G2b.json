@@ -1,0 +1,407 @@
+{
+ "n_runs": 72,
+ "rows": [
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_end",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 1.1424777841019755,
+   "sd": 0.14277971314611007,
+   "min": 1.0223946105498476,
+   "max": 1.3003512167071078
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_end",
+   "backbone": "PatchTST",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 5.77161369090436,
+   "sd": 0.5930624918924094,
+   "min": 5.294271949675665,
+   "max": 6.435527745885256
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_end",
+   "backbone": "TSMixer",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 14.024205065964624,
+   "sd": 0.21371877048788357,
+   "min": 13.833267535322063,
+   "max": 14.255072713862326
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_end",
+   "backbone": "TimeBase",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 1.3041825769038422,
+   "sd": 0.18585111307329644,
+   "min": 1.1121666018678988,
+   "max": 1.4831847523438015
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_front",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.9446769757714016,
+   "sd": 0.04201274837405474,
+   "min": 0.896256699039691,
+   "max": 0.9714714180783715
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_front",
+   "backbone": "PatchTST",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 3.6261654094429745,
+   "sd": 0.3191593972170193,
+   "min": 3.2748240469778054,
+   "max": 3.8981800375418265
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_front",
+   "backbone": "TSMixer",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 14.040721352334835,
+   "sd": 0.009239866215309584,
+   "min": 14.032018592142643,
+   "max": 14.050417973440906
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_front",
+   "backbone": "TimeBase",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 1.127373697921727,
+   "sd": 0.2947078452456793,
+   "min": 0.8867928359624271,
+   "max": 1.4560948144866368
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_mid",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.8353198127360235,
+   "sd": 0.023062056929650448,
+   "min": 0.8088739546815504,
+   "max": 0.8512484604567753
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_mid",
+   "backbone": "PatchTST",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 3.479962194770257,
+   "sd": 0.5315886588243315,
+   "min": 3.075134537237842,
+   "max": 4.081966348698704
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_mid",
+   "backbone": "TSMixer",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 12.425780306172875,
+   "sd": 0.04957702790220946,
+   "min": 12.38116114316992,
+   "max": 12.479149981288236
+  },
+  {
+   "dataset": "ETTh2",
+   "split": "Asec_mid",
+   "backbone": "TimeBase",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.9554167191257353,
+   "sd": 0.055109668679425884,
+   "min": 0.8927080096681089,
+   "max": 0.9961406469811827
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_end",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.7532037828488608,
+   "sd": 0.026798036730399634,
+   "min": 0.7236533390589481,
+   "max": 0.7759296793358412
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_end",
+   "backbone": "PatchTST",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 1.3666068662877109,
+   "sd": 0.14324561672835856,
+   "min": 1.2023529159937207,
+   "max": 1.4656094620604008
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_end",
+   "backbone": "TSMixer",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 1.9525155136277987,
+   "sd": 0.14978997446843267,
+   "min": 1.8005418742381976,
+   "max": 2.1000218841409826
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_end",
+   "backbone": "TimeBase",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.7879780990852442,
+   "sd": 0.05099195731141297,
+   "min": 0.7520716939855414,
+   "max": 0.8463445082025159
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_front",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.7323074742518131,
+   "sd": 0.023910424712694094,
+   "min": 0.7145647601141063,
+   "max": 0.7594983695575361
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_front",
+   "backbone": "PatchTST",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 1.3632972535693468,
+   "sd": 0.04108802099148379,
+   "min": 1.3230779563280484,
+   "max": 1.4052021210707202
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_front",
+   "backbone": "TSMixer",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 3.171586735744589,
+   "sd": 0.1864698506440005,
+   "min": 3.016895619580736,
+   "max": 3.3786396534256604
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_front",
+   "backbone": "TimeBase",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.7766251095480065,
+   "sd": 0.015546198730759592,
+   "min": 0.7589457951150163,
+   "max": 0.7881602585305563
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_mid",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.7172300786076238,
+   "sd": 0.012534366976110893,
+   "min": 0.7068272890451239,
+   "max": 0.7311462213760835
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_mid",
+   "backbone": "PatchTST",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 1.1625826535917154,
+   "sd": 0.09907717347963282,
+   "min": 1.06066137386506,
+   "max": 1.2585469139635523
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_mid",
+   "backbone": "TSMixer",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 3.2179000152215127,
+   "sd": 0.3687309974536852,
+   "min": 2.9436748394614174,
+   "max": 3.6370816783609694
+  },
+  {
+   "dataset": "ETTm1",
+   "split": "Asec_mid",
+   "backbone": "TimeBase",
+   "recipe": "B0",
+   "n_seed": 3,
+   "mean": 0.8577809660598277,
+   "sd": 0.2269800151760849,
+   "min": 0.7214349135198651,
+   "max": 1.1198024969846374
+  }
+ ],
+ "recommendations": [
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "rank": 1,
+   "recipe": "B0",
+   "mean_std_mse": 0.9446769757714016,
+   "sd": 0.04201274837405474,
+   "n_seed": 3,
+   "gain_vs_B0": 0.0,
+   "gain_ratio": 1.0,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "rank": 1,
+   "recipe": "B0",
+   "mean_std_mse": 3.6261654094429745,
+   "sd": 0.3191593972170193,
+   "n_seed": 3,
+   "gain_vs_B0": 0.0,
+   "gain_ratio": 1.0,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "rank": 1,
+   "recipe": "B0",
+   "mean_std_mse": 14.040721352334835,
+   "sd": 0.009239866215309584,
+   "n_seed": 3,
+   "gain_vs_B0": 0.0,
+   "gain_ratio": 1.0,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "rank": 1,
+   "recipe": "B0",
+   "mean_std_mse": 1.127373697921727,
+   "sd": 0.2947078452456793,
+   "n_seed": 3,
+   "gain_vs_B0": 0.0,
+   "gain_ratio": 1.0,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "rank": 1,
+   "recipe": "B0",
+   "mean_std_mse": 0.7323074742518131,
+   "sd": 0.023910424712694094,
+   "n_seed": 3,
+   "gain_vs_B0": 0.0,
+   "gain_ratio": 1.0,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "rank": 1,
+   "recipe": "B0",
+   "mean_std_mse": 1.3632972535693468,
+   "sd": 0.04108802099148379,
+   "n_seed": 3,
+   "gain_vs_B0": 0.0,
+   "gain_ratio": 1.0,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "rank": 1,
+   "recipe": "B0",
+   "mean_std_mse": 3.171586735744589,
+   "sd": 0.1864698506440005,
+   "n_seed": 3,
+   "gain_vs_B0": 0.0,
+   "gain_ratio": 1.0,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "rank": 1,
+   "recipe": "B0",
+   "mean_std_mse": 0.7766251095480065,
+   "sd": 0.015546198730759592,
+   "n_seed": 3,
+   "gain_vs_B0": 0.0,
+   "gain_ratio": 1.0,
+   "drift_band": "中漂移",
+   "n_channels": 7
+  }
+ ],
+ "consistency": {
+  "split": "Asec_front",
+  "datasets": [
+   "ETTh2",
+   "ETTm1"
+  ],
+  "backbones": [
+   "DLinear",
+   "PatchTST",
+   "TSMixer",
+   "TimeBase"
+  ],
+  "pairs": []
+ },
+ "regimes": {
+  "ETTh2": {
+   "n_channels": 7,
+   "season": 24,
+   "n_origins": 12170,
+   "std_mse_snaive_median": 1.0,
+   "std_mse_persistence_median": 0.7690857532836862,
+   "n_runs": 36
+  },
+  "ETTm1": {
+   "n_channels": 7,
+   "season": 96,
+   "n_origins": 48752,
+   "std_mse_snaive_median": 1.0,
+   "std_mse_persistence_median": 1.8181218242801616,
+   "n_runs": 36
+  }
+ }
+}

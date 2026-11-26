@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Compute inventory. Training time is the wall-clock sum with $N_{\text{out}}$ contention-inflated runs replaced by their same-configuration group median (see text).}
+\label{tab:compute}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Grid & Runs & Train (h) & $N_{\text{out}}$ & Purpose \\
+\midrule
+G1 & 396 & 1.86 & 2 & L1 main table; Figs.~1,3,4,5; Tables~3,4 \\
+G2 & 1296 & 2.70 & 0 & L2 budget gradient; Figs.~2,2b (three arms) \\
+G2b & 72 & 0.38 & 0 & A'' recency control \\
+G3 & 260 & 4.82 & 37 & split-B ecological validity; Fig.~6 \\
+G4 & 65 & 1.55 & 0 & weather generalization \\
+G5 & 24 & 3.61 & 0 & electricity sampling (wide stream) \\
+G6_inter & 96 & 1.15 & 0 & F1$\times$F4 interaction 2$\times$2 \\
+\midrule
+\textbf{Total} & \textbf{2209} & \textbf{16.08} & \textbf{39} & \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__TimeBase__F1_revin__s0",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "TimeBase",
+ "recipe": "F1_revin",
+ "seed": 0,
+ "mse_frozen": 1.089231014251709,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.0178430080413818,
+ "seconds": 2.7
+}

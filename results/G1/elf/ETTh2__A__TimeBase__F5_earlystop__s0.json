@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__TimeBase__F5_earlystop__s0",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "TimeBase",
+ "recipe": "F5_earlystop",
+ "seed": 0,
+ "mse_frozen": 1.2332226037979126,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.036364197731018,
+ "seconds": 2.9
+}

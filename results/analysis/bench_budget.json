@@ -1,0 +1,24 @@
+{
+ "timings_ETTh2": {
+  "DLinear": 3.107025384902954,
+  "PatchTST": 10.498509407043457,
+  "TimeBase": 2.270254611968994,
+  "TSMixer": 5.281101703643799
+ },
+ "timings_ETTm1": {
+  "DLinear": 8.366189956665039,
+  "PatchTST": 42.54365158081055,
+  "TimeBase": 9.29140019416809,
+  "TSMixer": 22.260191679000854
+ },
+ "timings_electricity": {
+  "DLinear": 17.746370553970337,
+  "PatchTST": 542.2604854106903
+ },
+ "total_nominal_gpuh": 6.23,
+ "total_with_margin_gpuh": 9.34,
+ "ratio_vs_paper": 0.058,
+ "device": "cuda",
+ "torch": "2.9.0+cu130",
+ "gpu": "NVIDIA GeForce RTX 5070"
+}

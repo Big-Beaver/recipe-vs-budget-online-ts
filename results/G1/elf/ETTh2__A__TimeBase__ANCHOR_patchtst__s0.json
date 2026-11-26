@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__TimeBase__ANCHOR_patchtst__s0",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "TimeBase",
+ "recipe": "ANCHOR_patchtst",
+ "seed": 0,
+ "mse_frozen": 19.91131019592285,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.343572735786438,
+ "seconds": 7.9
+}

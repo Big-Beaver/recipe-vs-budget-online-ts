@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__TimeBase__F2_L48__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "TimeBase",
+ "recipe": "F2_L48",
+ "seed": 0,
+ "mse_frozen": 1.4281468391418457,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.5740582346916199,
+ "seconds": 9.9
+}

@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__TSMixer__F3_mae__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "TSMixer",
+ "recipe": "F3_mae",
+ "seed": 0,
+ "mse_frozen": 1.808793306350708,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.5826661586761475,
+ "seconds": 23.1
+}

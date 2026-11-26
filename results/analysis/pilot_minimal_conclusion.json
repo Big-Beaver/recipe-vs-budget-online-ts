@@ -1,0 +1,74 @@
+{
+ "n_runs": 36,
+ "backbones": [
+  "CMoS",
+  "DLinear",
+  "TimeBase"
+ ],
+ "stats": {
+  "CMoS|B0": {
+   "mean": 0.9882756441309001,
+   "sd": 0.01929707087946671
+  },
+  "CMoS|F5_epoch5": {
+   "mean": 1.1380765555654742,
+   "sd": 0.01587006633147388
+  },
+  "CMoS|F5_earlystop": {
+   "mean": 0.9824346112127831,
+   "sd": 0.007240062072113607
+  },
+  "CMoS|F6_tslib": {
+   "mean": 11.824701144854666,
+   "sd": 0.26779295006584075
+  },
+  "DLinear|B0": {
+   "mean": 0.8926475684449718,
+   "sd": 0.13677223098830338
+  },
+  "DLinear|F5_epoch5": {
+   "mean": 0.8341449189703954,
+   "sd": 0.05674152775484047
+  },
+  "DLinear|F5_earlystop": {
+   "mean": 0.7591339976162778,
+   "sd": 0.029059737683844237
+  },
+  "DLinear|F6_tslib": {
+   "mean": 1.744551596156808,
+   "sd": 0.08205458330752106
+  },
+  "TimeBase|B0": {
+   "mean": 0.8308439127381195,
+   "sd": 0.013036477619236939
+  },
+  "TimeBase|F5_epoch5": {
+   "mean": 0.8949029208057132,
+   "sd": 0.089081266920232
+  },
+  "TimeBase|F5_earlystop": {
+   "mean": 0.8245496881505122,
+   "sd": 0.04731147591683528
+  },
+  "TimeBase|F6_tslib": {
+   "mean": 9.51474295092243,
+   "sd": 0.07104038259806626
+  }
+ },
+ "decisions": {
+  "CMoS|F5_epoch5": "KEEP",
+  "CMoS|F5_earlystop": "EXCLUDE",
+  "CMoS|F6_tslib": "KEEP",
+  "DLinear|F5_epoch5": "EXCLUDE",
+  "DLinear|F5_earlystop": "EXCLUDE",
+  "DLinear|F6_tslib": "KEEP",
+  "TimeBase|F5_epoch5": "EXCLUDE",
+  "TimeBase|F5_earlystop": "EXCLUDE",
+  "TimeBase|F6_tslib": "KEEP"
+ },
+ "f6_effect_ratio": {
+  "CMoS": 11.964982861895207,
+  "DLinear": 1.954356520788924,
+  "TimeBase": 11.451901861525053
+ }
+}

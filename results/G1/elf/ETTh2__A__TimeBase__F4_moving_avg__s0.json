@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__TimeBase__F4_moving_avg__s0",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "TimeBase",
+ "recipe": "F4_moving_avg",
+ "seed": 0,
+ "mse_frozen": 1.2485761642456055,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.047272801399231,
+ "seconds": 2.8
+}

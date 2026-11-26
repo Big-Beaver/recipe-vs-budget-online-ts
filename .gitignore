@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.tmp.npz
+*.tmp.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,71 @@
+{
+ "dataset": "ETTh2",
+ "split_tag": "Aprime_p05",
+ "backbone": "TimeBase",
+ "recipe_tag": "F1_none",
+ "seed": 0,
+ "budget_arm": "early_stop",
+ "steps_override": null,
+ "run_id": "ETTh2__Aprime_p05__TimeBase__F1_none__s0__early_stop",
+ "grid": "G2",
+ "n_channels": 7,
+ "n_rows": 17420,
+ "season": 24,
+ "split_pretrain": [
+  3484,
+  4355
+ ],
+ "split_val": [
+  4355,
+  5226
+ ],
+ "split_online": [
+  5226,
+  17420
+ ],
+ "n_origins": 12170,
+ "lookback": 96,
+ "horizon": 24,
+ "n_params": 480,
+ "epochs_run": 18,
+ "steps_run": 450,
+ "best_val_loss": 9.855454444885254,
+ "final_train_loss": 16.416439292661604,
+ "converged": true,
+ "train_seconds": 0.671,
+ "peak_mem_mb": 70.25,
+ "eval_seconds": 0.037,
+ "rls_seconds": 2.601,
+ "mse_frozen": 16.61770248413086,
+ "mse_persistence": 20.13554573059082,
+ "mse_snaive": 18.915952682495117,
+ "mse_rls": 13.99028205871582,
+ "std_mse_frozen": 0.8785020116649442,
+ "std_mse_persistence": 1.0644743126908072,
+ "std_mse_snaive": 1.0,
+ "std_mse_rls": 0.7396022972537075,
+ "sig_frozen_vs_snaive": {
+  "mean_diff": -2.2982554995562623,
+  "ci_lo": -3.8584183698508823,
+  "ci_hi": -0.9485747567780909,
+  "significant": true,
+  "n": 12170
+ },
+ "indicators": {
+  "val_mse": 9.855455045029375,
+  "drift_mmd": 1.2948858750023646,
+  "drift_ks": 0.2197802197802198,
+  "drift_mean": 0.4268632077470081,
+  "drift_stdratio": 0.9667011651410204,
+  "res_kurtosis": 8.796456894274279,
+  "res_q99_q50": 8.549395732937816,
+  "res_q95_q50": 5.5303819897572675,
+  "res_acf1": 0.4626424781775027,
+  "res_acf_decay": -0.03330313909593176,
+  "tcv_ratio": 0.6831259196382642,
+  "pert_amp_slope": NaN
+ },
+ "device": "cuda",
+ "torch_version": "2.9.0+cu130",
+ "timestamp": "2026-11-01T21:07:23"
+}

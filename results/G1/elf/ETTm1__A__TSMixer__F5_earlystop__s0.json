@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__TSMixer__F5_earlystop__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "TSMixer",
+ "recipe": "F5_earlystop",
+ "seed": 0,
+ "mse_frozen": 1.7538175582885742,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.57778000831604,
+ "seconds": 13.6
+}

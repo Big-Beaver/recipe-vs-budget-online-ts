@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__PatchTST__F5_earlystop__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "PatchTST",
+ "recipe": "F5_earlystop",
+ "seed": 0,
+ "mse_frozen": 1.0585253238677979,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.552640974521637,
+ "seconds": 31.5
+}

@@ -1,0 +1,71 @@
+{
+ "dataset": "weather",
+ "split_tag": "A",
+ "backbone": "PatchTST",
+ "recipe_tag": "F4_moving_avg",
+ "seed": 0,
+ "budget_arm": "fixed_epoch",
+ "steps_override": null,
+ "run_id": "weather__A__PatchTST__F4_moving_avg__s0",
+ "grid": "G4",
+ "n_channels": 21,
+ "n_rows": 52696,
+ "season": 144,
+ "split_pretrain": [
+  0,
+  13174
+ ],
+ "split_val": [
+  13174,
+  15808
+ ],
+ "split_online": [
+  15808,
+  52696
+ ],
+ "n_origins": 36864,
+ "lookback": 96,
+ "horizon": 24,
+ "n_params": 635416,
+ "epochs_run": 10,
+ "steps_run": 4090,
+ "best_val_loss": 0.34906235337257385,
+ "final_train_loss": 0.2944118385377654,
+ "converged": false,
+ "train_seconds": 219.512,
+ "peak_mem_mb": 521.36,
+ "eval_seconds": 4.11,
+ "rls_seconds": 20.527,
+ "mse_frozen": 1.096865177154541,
+ "mse_persistence": 1.042950987815857,
+ "mse_snaive": 1.7683159112930298,
+ "mse_rls": 0.7354162335395813,
+ "std_mse_frozen": 0.6202880210202317,
+ "std_mse_persistence": 0.5897990178990299,
+ "std_mse_snaive": 1.0,
+ "std_mse_rls": 0.4158850965729475,
+ "sig_frozen_vs_snaive": {
+  "mean_diff": -0.6714496851505705,
+  "ci_lo": -0.91026970594839,
+  "ci_hi": -0.4461495820261569,
+  "significant": true,
+  "n": 36864
+ },
+ "indicators": {
+  "val_mse": 0.3773231665693852,
+  "drift_mmd": 0.8209758835686839,
+  "drift_ks": 0.24717174388405047,
+  "drift_mean": 0.6811758086995913,
+  "drift_stdratio": 1.1589778022305788,
+  "res_kurtosis": 27.198611146028103,
+  "res_q99_q50": 15.738406168156907,
+  "res_q95_q50": 7.7756354956808735,
+  "res_acf1": 0.711956245792525,
+  "res_acf_decay": -0.10010907969138617,
+  "tcv_ratio": 0.47274865775776953,
+  "pert_amp_slope": NaN
+ },
+ "device": "cuda",
+ "torch_version": "2.9.0+cu130",
+ "timestamp": "2026-11-02T21:23:17"
+}

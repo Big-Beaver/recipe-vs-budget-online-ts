@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__TimeBase__F3_mae__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "TimeBase",
+ "recipe": "F3_mae",
+ "seed": 0,
+ "mse_frozen": 0.6972910165786743,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.5391611456871033,
+ "seconds": 10.8
+}

@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__DLinear__ANCHOR_patchtst__s0",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "DLinear",
+ "recipe": "ANCHOR_patchtst",
+ "seed": 0,
+ "mse_frozen": 9.933127403259277,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.3190069198608398,
+ "seconds": 7.1
+}

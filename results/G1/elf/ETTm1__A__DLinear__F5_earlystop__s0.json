@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__DLinear__F5_earlystop__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "DLinear",
+ "recipe": "F5_earlystop",
+ "seed": 0,
+ "mse_frozen": 0.685907244682312,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.5377943515777588,
+ "seconds": 9.7
+}

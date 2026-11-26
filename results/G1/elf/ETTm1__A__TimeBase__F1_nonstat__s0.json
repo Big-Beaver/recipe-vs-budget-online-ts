@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTm1__A__TimeBase__F1_nonstat__s0",
+ "dataset": "ETTm1",
+ "split": "A",
+ "backbone": "TimeBase",
+ "recipe": "F1_nonstat",
+ "seed": 0,
+ "mse_frozen": 0.7282997965812683,
+ "mse_elf_linear": 0.5151170492172241,
+ "mse_elf_mix": 0.542406439781189,
+ "seconds": 12.7
+}

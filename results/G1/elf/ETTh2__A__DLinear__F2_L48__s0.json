@@ -1,0 +1,12 @@
+{
+ "run_id": "ETTh2__A__DLinear__F2_L48__s0",
+ "dataset": "ETTh2",
+ "split": "A",
+ "backbone": "DLinear",
+ "recipe": "F2_L48",
+ "seed": 0,
+ "mse_frozen": 1.2631062269210815,
+ "mse_elf_linear": 3.7487146854400635,
+ "mse_elf_mix": 1.0354632139205933,
+ "seconds": 2.2
+}

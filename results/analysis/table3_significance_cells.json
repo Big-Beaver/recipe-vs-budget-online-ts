@@ -1,0 +1,1664 @@
+{
+ "description": "Per-cell majority-seed significance vs seasonal-naive (block bootstrap) for the cells shown in Table 3 (tab:main-matrix). majority_significant = strictly more than half of seeds significant.",
+ "n_cells_shown": 207,
+ "n_majority_significant": 177,
+ "pct": 85.5,
+ "cells": [
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F1_none",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F1_nonstat",
+   "n_seed": 3,
+   "n_sig_seeds": 1,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F1_revin",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F2_L192",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F2_L336",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F2_L48",
+   "n_seed": 3,
+   "n_sig_seeds": 1,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F3_huber",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F3_mae",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F4_moving_avg",
+   "n_seed": 3,
+   "n_sig_seeds": 1,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 3,
+   "n_sig_seeds": 1,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F5_earlystop",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F5_epoch5",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "DLinear",
+   "recipe": "F6_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "ANCHOR_audit",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "B0",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F1_none",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F1_nonstat",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F1_revin",
+   "n_seed": 3,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F2_L192",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F2_L336",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F2_L48",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F3_huber",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F3_mae",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F4_moving_avg",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 3,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F5_earlystop",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F5_epoch5",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "PatchTST",
+   "recipe": "F6_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "B0",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F1_none",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F1_nonstat",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F1_revin",
+   "n_seed": 3,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F2_L192",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F2_L336",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F2_L48",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F3_huber",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F3_mae",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F4_moving_avg",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 3,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F5_earlystop",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F5_epoch5",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TSMixer",
+   "recipe": "F6_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "B0",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F1_none",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F1_nonstat",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F1_revin",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F2_L192",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F2_L336",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F2_L48",
+   "n_seed": 3,
+   "n_sig_seeds": 1,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F3_huber",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F3_mae",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F4_moving_avg",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 3,
+   "n_sig_seeds": 1,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F5_earlystop",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F5_epoch5",
+   "n_seed": 3,
+   "n_sig_seeds": 1,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTh2",
+   "backbone": "TimeBase",
+   "recipe": "F6_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 1,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F1_none",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F1_nonstat",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F1_revin",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F2_L192",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F2_L336",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F2_L48",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F3_huber",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F3_mae",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F4_moving_avg",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F5_earlystop",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F5_epoch5",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "DLinear",
+   "recipe": "F6_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 1,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "ANCHOR_audit",
+   "n_seed": 3,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 3,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "B0",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F1_none",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F1_nonstat",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F1_revin",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F2_L192",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F2_L336",
+   "n_seed": 3,
+   "n_sig_seeds": 1,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F2_L48",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F3_huber",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F3_mae",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F4_moving_avg",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F5_earlystop",
+   "n_seed": 3,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F5_epoch5",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "PatchTST",
+   "recipe": "F6_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "B0",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F1_none",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F1_nonstat",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F1_revin",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F2_L192",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F2_L336",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F2_L48",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F3_huber",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F3_mae",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F4_moving_avg",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F5_earlystop",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F5_epoch5",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TSMixer",
+   "recipe": "F6_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "B0",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F1_none",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F1_nonstat",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F1_revin",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F2_L192",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F2_L336",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F2_L48",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F3_huber",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F3_mae",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F4_moving_avg",
+   "n_seed": 3,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F5_earlystop",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F5_epoch5",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "ETTm1",
+   "backbone": "TimeBase",
+   "recipe": "F6_tslib",
+   "n_seed": 3,
+   "n_sig_seeds": 3,
+   "majority_significant": true
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 2,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "DLinear",
+   "recipe": "F1_none",
+   "n_seed": 2,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "DLinear",
+   "recipe": "F1_nonstat",
+   "n_seed": 2,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "DLinear",
+   "recipe": "F1_revin",
+   "n_seed": 2,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "DLinear",
+   "recipe": "F5_earlystop",
+   "n_seed": 2,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "DLinear",
+   "recipe": "F5_epoch5",
+   "n_seed": 2,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "PatchTST",
+   "recipe": "B0",
+   "n_seed": 2,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "PatchTST",
+   "recipe": "F1_none",
+   "n_seed": 2,
+   "n_sig_seeds": 1,
+   "majority_significant": false
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "PatchTST",
+   "recipe": "F1_nonstat",
+   "n_seed": 2,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "PatchTST",
+   "recipe": "F1_revin",
+   "n_seed": 2,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "PatchTST",
+   "recipe": "F5_earlystop",
+   "n_seed": 2,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "electricity",
+   "backbone": "PatchTST",
+   "recipe": "F5_epoch5",
+   "n_seed": 2,
+   "n_sig_seeds": 2,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 1,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "B0",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F1_none",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F1_nonstat",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F1_revin",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F2_L192",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F2_L336",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F2_L48",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F3_huber",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F3_mae",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F4_moving_avg",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F5_earlystop",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F5_epoch5",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "DLinear",
+   "recipe": "F6_tslib",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "ANCHOR_audit",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "B0",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F1_none",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F1_nonstat",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F1_revin",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F2_L192",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F2_L336",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F2_L48",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F3_huber",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F3_mae",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F4_moving_avg",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F5_earlystop",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F5_epoch5",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "PatchTST",
+   "recipe": "F6_tslib",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "B0",
+   "n_seed": 1,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F1_none",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F1_nonstat",
+   "n_seed": 1,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F1_revin",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F2_L192",
+   "n_seed": 1,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F2_L336",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F2_L48",
+   "n_seed": 1,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F3_huber",
+   "n_seed": 1,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F3_mae",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F4_moving_avg",
+   "n_seed": 1,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F5_earlystop",
+   "n_seed": 1,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F5_epoch5",
+   "n_seed": 1,
+   "n_sig_seeds": 0,
+   "majority_significant": false
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TSMixer",
+   "recipe": "F6_tslib",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "ANCHOR_patchtst",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "ANCHOR_tslib",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "B0",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F1_none",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F1_nonstat",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F1_revin",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F2_L192",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F2_L336",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F2_L48",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F3_huber",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F3_mae",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F4_moving_avg",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F4_trend_seasonal",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F5_earlystop",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F5_epoch5",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  },
+  {
+   "dataset": "weather",
+   "backbone": "TimeBase",
+   "recipe": "F6_tslib",
+   "n_seed": 1,
+   "n_sig_seeds": 1,
+   "majority_significant": true
+  }
+ ]
+}
